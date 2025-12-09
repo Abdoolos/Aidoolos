@@ -4,9 +4,9 @@ import { useInView } from 'react-intersection-observer'
 import { Send, Mail, MapPin, Phone, Linkedin, Github, Twitter, CheckCircle } from 'lucide-react'
 
 const contactInfo = [
-  { icon: Mail, label: 'E-post', value: 'hei@eksempel.no', href: 'mailto:hei@eksempel.no' },
-  { icon: MapPin, label: 'Lokasjon', value: 'Oslo, Norge', href: '#' },
-  { icon: Phone, label: 'Telefon', value: '+47 123 45 678', href: 'tel:+4712345678' },
+  { icon: Mail, label: 'E-post', value: 'ah2xx@hotmail.com', href: 'mailto:ah2xx@hotmail.com' },
+  { icon: MapPin, label: 'Lokasjon', value: 'Norge', href: '#' },
+  { icon: Phone, label: 'Telefon', value: '+47 998 58 236', href: 'tel:+4799858236' },
 ]
 
 const socialLinks = [
