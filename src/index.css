@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FAFAFA;
+  color: #1F2937;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E5E5E5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9CA3AF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #60A5FA;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(96, 165, 250, 0.3);
+  color: #1F2937;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom cursor styles */
+.custom-cursor {
+  cursor: none;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Neural line animation */
+.neural-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: signal 3s ease-in-out infinite;
+}
+
+@keyframes signal {
+  0% {
+    stroke-dashoffset: 1000;
+  }
+  50% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -1000;
+  }
+}
+
+/* Particle animation */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(96, 165, 250, 0.3);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Typewriter effect */
+.typewriter {
+  overflow: hidden;
+  border-right: 2px solid #60A5FA;
+  white-space: nowrap;
+  animation: typing 4s steps(40) infinite, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  0%, 100% { width: 0 }
+  50%, 90% { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+/* Skill bar animation */
+.skill-bar {
+  transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Card hover effect */
+.project-card {
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(31, 41, 55, 0.2);
+}
+
+/* Button styles */
+.btn-primary {
+  @apply px-6 py-3 bg-dark-gray text-pure-white rounded-xl font-medium
+         transition-all duration-300 ease-smooth
+         hover:scale-105 hover:shadow-lg
+         focus:outline-none focus:ring-2 focus:ring-accent-blue focus:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-transparent border-2 border-dark-gray text-dark-gray rounded-xl font-medium
+         transition-all duration-300 ease-smooth
+         hover:bg-dark-gray hover:text-pure-white hover:scale-105
+         focus:outline-none focus:ring-2 focus:ring-accent-blue focus:ring-offset-2;
+}
+
+/* Link underline animation */
+.link-animated {
+  position: relative;
+}
+
+.link-animated::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #60A5FA;
+  transition: width 0.3s ease;
+}
+
+.link-animated:hover::after {
+  width: 100%;
+}
+
+/* Form input styles */
+.input-field {
+  @apply w-full px-4 py-3 bg-white border-2 border-light-gray rounded-xl
+         transition-all duration-300
+         focus:outline-none focus:border-accent-blue focus:shadow-glow;
+}
+
+/* Section spacing */
+.section {
+  @apply py-20 md:py-32;
+}
+
+/* Container */
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Horizontal pulse animations for neural lines */
+@keyframes pulseHorizontal1 {
+  0%, 100% { left: 0; }
+  50% { left: calc(100% - 12px); }
+}
+
+@keyframes pulseHorizontal2 {
+  0%, 100% { left: calc(100% - 12px); }
+  50% { left: 0; }
+}
+
+.animate-pulse-horizontal-1 {
+  animation: pulseHorizontal1 2s ease-in-out infinite;
+}
+
+.animate-pulse-horizontal-2 {
+  animation: pulseHorizontal2 2s ease-in-out infinite;
+}
